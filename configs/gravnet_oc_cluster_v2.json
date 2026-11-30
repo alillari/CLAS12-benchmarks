@@ -1,0 +1,20 @@
+{
+  "seed": 71,
+  "dimensions": 3,
+  "q_min": 0.5,
+  "background_weight": 1.0,
+  "auxiliary_weight": 0.5,
+  "weight_decay": 0.0001,
+  "calibration_events": 128,
+  "beta_grid": [0.1, 0.3, 0.5, 0.7],
+  "radius_grid": [0.35, 0.6, 0.85],
+  "signal_grid": [0.0, 0.5],
+  "main_beta_grid": [0.025, 0.1, 0.3, 0.5, 0.7],
+  "main_radius_grid": [0.35, 0.6, 0.85, 1.0, 1.2],
+  "main_signal_grid": [0.0, 0.2, 0.5],
+  "min_size": 4,
+  "overfit": {"events": 4, "batch": 4, "steps": 1800, "lr": 0.001, "graph": {"width": 72, "layers": 4, "coordinates": 6, "propagate": 24, "neighbors": 8}},
+  "pilot": {"events": 1024, "batch": 12, "steps": 600, "lr": 0.001, "graph": {"width": 72, "layers": 4, "coordinates": 6, "propagate": 24, "neighbors": 8}},
+  "refine": {"events": 12000, "batch": 12, "steps": 6000, "lr": 0.0002, "graph": {"width": 192, "layers": 6, "coordinates": 8, "propagate": 64, "neighbors": 24}},
+  "main": {"events": 12000, "batch": 12, "steps": 3600, "lr": 0.0005, "graph": {"width": 192, "layers": 6, "coordinates": 8, "propagate": 64, "neighbors": 24}}
+}

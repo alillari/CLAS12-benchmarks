@@ -18,6 +18,7 @@ controls import the native head and backbone from a pinned CLAS12 checkout.
 | Method | Included support |
 |---|---|
 | EggNet | Upstream source, CLAS12 exporter, training and DBSCAN evaluation |
+| GravNet Object Condensation | [CVT cluster track finding](docs/GRAVNET_OC.md) with validation-locked decoding |
 | Exa.TrkX | Upstream embedding/filter forwards and Torch Interaction Network port |
 | GATConv, GCNConv, GraphConv, SAGEConv | PyTorch Geometric models and [matched HDF5 noise-tagging benchmark](docs/NOISE_TAGGING.md#fixed-geometry-gnns) |
 | GravNet and GarNet | Native PyTorch models and [cluster noise tagging on HDF5 v2](docs/GRAPH_NOISE_V2.md) |
